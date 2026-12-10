@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "checks": [
+    "Python syntax for23 source files",
+    "DeepCAD small-volume forward and backward",
+    "NIDDL odd-size padding/cropping forward and backward;294433 parameters",
+    "Balanced100/100/100 whole-video split",
+    "Noisy interleaved-frame target construction",
+    "Identity-model temporal/spatial Hann blending including tail tiles",
+    "Full-video MSE/PSNR and framewise SSIM aggregation",
+    "Unchanged source hash verification",
+    "Pinned official NIDDL backbone hash verification",
+    "Public CLI: checkpoint loading to native TIFF inference to metrics",
+    "Private path and common credential-pattern scan"
+  ],
+  "environment": {
+    "python": "3.12",
+    "torch": "2.4.0",
+    "numpy": "1.26.4",
+    "scipy": "1.14.1",
+    "tifffile": "2024.8.30",
+    "device": "CPU, macOS arm64"
+  },
+  "limits": [
+    "No full GPU retraining or80-video benchmark rerun",
+    "No data or checkpoints included",
+    "Historical CUDA environment not fully locked"
+  ],
+  "synthetic_test_inputs": "Tiny temporary arrays for software verification only; not benchmark data/results"
+}

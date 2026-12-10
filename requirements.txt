@@ -1,0 +1,7 @@
+# Portable validation environment; original GPU experiment used PyTorch2.4.0+cu121.
+# Install a CUDA-compatible PyTorch build separately when needed.
+torch==2.4.0
+numpy==1.26.4
+scipy==1.14.1
+tifffile==2024.8.30
+matplotlib==3.9.2

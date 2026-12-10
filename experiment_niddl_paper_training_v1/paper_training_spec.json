@@ -1,0 +1,74 @@
+{
+  "architecture": "official NIDDL UNet_fixed, 2D, 32 channels, 3x3 convolutions",
+  "official_pytorch_revision": "3592ae7b3c3d5bf98f937c677ff3b117826e0e8d",
+  "official_tensorflow_revision": "1565065d891d41bce4e03433ec184d210fa1c749",
+  "backbone_sha256": "647294462874b464b04b1143e32f92ca058775f9ddce7ca4195055d5dce5f50e",
+  "paper_doi": "10.1038/s41467-022-32886-w",
+  "epochs": 100,
+  "batch_size": 50,
+  "physical_microbatch": 2,
+  "train_pairs": 1000,
+  "train_pairs_per_epoch": 1000,
+  "steps_per_epoch": 20,
+  "loss": "L1",
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "betas": [
+    0.9,
+    0.999
+  ],
+  "epsilon": 1e-08,
+  "weight_decay": 0,
+  "learning_rate_schedule": "constant",
+  "amp": false,
+  "gradient_clipping": null,
+  "augmentation": "none",
+  "normalization": {
+    "scale": 1.0,
+    "offset": 0.0,
+    "clip": false,
+    "source": "official train.py/utils.py feed native image intensity directly; no call to NormalizeImage in training path"
+  },
+  "seed": 42,
+  "selection": "final epoch 100, matching official final-model saving; validation diagnostics do not select checkpoint",
+  "input_shape_BCHW": [
+    50,
+    1,
+    250,
+    250
+  ],
+  "network_internal_padding": "reflect on bottom/right to 256x256; crop output to original 250x250 BEFORE loss",
+  "validation_pairs": 600,
+  "test_pairs": 600,
+  "train_videos": [
+    1,
+    100
+  ],
+  "validation_videos": [
+    101,
+    200
+  ],
+  "test_videos": [
+    201,
+    300
+  ],
+  "validation_diagnostic": "5 random subsets of 10 held-out validation images per epoch, matching official diagnostic pattern; separate test is never used for updates",
+  "paper_sources": {
+    "lr": "Methods: Network optimization",
+    "batch_size": "Fig. 1D,F caption: 50 images",
+    "epoch_training_size": "Fig. 1D,F caption: 1000 images",
+    "epochs": "Fig. 1D caption and Fig. 1F: 100 epochs",
+    "loss": "Methods compares L1 vs L2; choose L1 supported by stable soma result and official default"
+  },
+  "adaptations": [
+    "User explicitly keeps native 250x250 instead of paper 512x512; no resampling",
+    "Effective batch 50 via 25 microbatches of 2 on 10 GB MIG; same averaged L1 gradient and one Adam step per 50 images; no BatchNorm/dropout in selected model",
+    "Use existing simulated paired data, not paper biological acquisition; keep user whole-video split",
+    "Use official PyTorch port on installed PyTorch runtime, not original TensorFlow 1 runtime",
+    "Fixed seed and checkpoint/resume are added for reproducibility and four-hour scheduler limit"
+  ],
+  "source_conflicts": [
+    "Paper Fig. 1D,F explicitly reports batch 50, 100 epochs, epoch training size 1000. Released trainer defaults are batch 6, 150 epochs, and cap per-epoch sampling at 500. This run follows the PAPER figure protocol: all 1000 training pairs per epoch, batch 50, 100 epochs; released-code cap/defaults are not silently substituted."
+  ],
+  "benchmark_80_used_for_training": false
+}

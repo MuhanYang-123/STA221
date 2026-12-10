@@ -1,0 +1,110 @@
+[
+  {
+    "path": "experiment_fixed_split_v1/add_fixed_noise.py",
+    "origin": "experiment_fixed_split_v1/add_fixed_noise.py",
+    "sha256": "0b76f5ee503e837a0e64938f1e4c738f79220a1ea5b6a88657a77e52f0d8ed80",
+    "changed": false
+  },
+  {
+    "path": "experiment_fixed_split_v1/fixed_split_plan.py",
+    "origin": "experiment_fixed_split_v1/fixed_split_plan.py",
+    "sha256": "1e97cc15e5332f5f4d975512165a6347b961117ed30c203d318441c539955e97",
+    "changed": false
+  },
+  {
+    "path": "experiment_fixed_split_v1/paired_tiff_utils.py",
+    "origin": "experiment_fixed_split_v1/paired_tiff_utils.py",
+    "sha256": "769dd1a999ac855dfa5316e317c3bf65fee6b3a7be429ca329beec6e2eeff94f",
+    "changed": false
+  },
+  {
+    "path": "experiment_fixed_split_v1/prepare_supervised_mixed.py",
+    "origin": "experiment_fixed_split_v1/prepare_supervised_mixed.py",
+    "sha256": "3b9859780ce6ff2191f75df1b350452fac6620cd2d43342c3750b4224081c0a5",
+    "changed": false
+  },
+  {
+    "path": "experiment_deepcad_selfsupervised_v1/deepcad_paper_backbone.py",
+    "origin": "experiment_deepcad_selfsupervised_v1/deepcad_paper_backbone.py",
+    "sha256": "8425f296ffe2e679ea33bd641942b4796a057e45ea4dfe689eb32f0df04c1cdc",
+    "changed": false
+  },
+  {
+    "path": "experiment_deepcad_selfsupervised_v1/train_selfsupervised.py",
+    "origin": "experiment_deepcad_selfsupervised_v1/train_selfsupervised.py",
+    "sha256": "33967c079ab452c81475daf052bc6ba8bfec90ed0331f93cae0a085a579909d8",
+    "changed": false
+  },
+  {
+    "path": "experiment_deepcad_selfsupervised_v1/fixed_split_plan.py",
+    "origin": "experiment_deepcad_selfsupervised_v1/fixed_split_plan.py",
+    "sha256": "1e97cc15e5332f5f4d975512165a6347b961117ed30c203d318441c539955e97",
+    "changed": false
+  },
+  {
+    "path": "experiment_deepcad_selfsupervised_v1/paired_tiff_utils.py",
+    "origin": "experiment_deepcad_selfsupervised_v1/paired_tiff_utils.py",
+    "sha256": "769dd1a999ac855dfa5316e317c3bf65fee6b3a7be429ca329beec6e2eeff94f",
+    "changed": false
+  },
+  {
+    "path": "experiment_deepcad_selfsupervised_v1/prepare_supervised_mixed.py",
+    "origin": "experiment_deepcad_selfsupervised_v1/prepare_supervised_mixed.py",
+    "sha256": "3b9859780ce6ff2191f75df1b350452fac6620cd2d43342c3750b4224081c0a5",
+    "changed": false
+  },
+  {
+    "path": "experiment_niddl_paper_training_v1/data.py",
+    "origin": "experiment_niddl_paper_training_v1/data.py",
+    "sha256": "112f18f098dfe836650eb95486cb19cfe904d9581b9350b86735e4e26d74ba4f",
+    "changed": false
+  },
+  {
+    "path": "experiment_niddl_paper_training_v1/paper_model.py",
+    "origin": "experiment_niddl_paper_training_v1/paper_model.py",
+    "sha256": "e1c2a6093ea1c755d8ebbb10be437a6fb8cd4bc800886ee15789a58939c4161c",
+    "changed": false
+  },
+  {
+    "path": "experiment_niddl_paper_training_v1/train.py",
+    "origin": "experiment_niddl_paper_training_v1/train.py",
+    "sha256": "30dd7e55be17d2dbd1671d256902273d1aa9d0f59578481c9dc048fbbd26a316",
+    "changed": false
+  },
+  {
+    "path": "experiment_niddl_paper_training_v1/evaluate.py",
+    "origin": "experiment_niddl_paper_training_v1/evaluate.py",
+    "sha256": "2a38ddbd5d943e17f426c4c48ba5463b16c933b9f6b3b6832f3cdfa64928ec3f",
+    "changed": false
+  },
+  {
+    "path": "experiment_niddl_paper_training_v1/predict.py",
+    "origin": "experiment_niddl_paper_training_v1/predict.py",
+    "sha256": "54d49ac9768fe2adb89a17ae399f739ed1e6ff4c553a144c1fa9137aadc67dd2",
+    "changed": false
+  },
+  {
+    "path": "experiment_niddl_paper_training_v1/niddl_official_unet.py",
+    "origin": "experiment_niddl_paper_training_v1/niddl_official_unet.py",
+    "sha256": "647294462874b464b04b1143e32f92ca058775f9ddce7ca4195055d5dce5f50e",
+    "changed": false
+  },
+  {
+    "path": "experiment_niddl_paper_training_v1/paper_training_spec.json",
+    "origin": "experiment_niddl_paper_training_v1/paper_training_spec.json",
+    "sha256": "db029cdd61ff3db5cc0330fc1a035c4a1cf2c9d416189e3861c07302e6c7c35a",
+    "changed": false
+  },
+  {
+    "path": "experiment_niddl_paper_training_v1/NIDDL_LICENSE",
+    "origin": "experiment_niddl_paper_training_v1/NIDDL_LICENSE",
+    "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+    "changed": false
+  },
+  {
+    "path": "noise_snr80_stronger_v1/add_noise.py",
+    "origin": "noise_snr80_stronger_v1/add_noise.py",
+    "sha256": "5f616b1600844b9e29ce8554ad31eca279b9eb1b7b2df2336edb4dd45baffc50",
+    "changed": false
+  }
+]

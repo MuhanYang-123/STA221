@@ -1,0 +1,9 @@
+{
+  "repository": "https://github.com/shiveshc/NIDDL",
+  "revision": "3592ae7b3c3d5bf98f937c677ff3b117826e0e8d",
+  "source_path": "cnn_archs_pytorch/unet_v.py",
+  "sha256": "647294462874b464b04b1143e32f92ca058775f9ddce7ca4195055d5dce5f50e",
+  "modified": false,
+  "license": "GPL-2.0",
+  "selected_model": "UNet_v(in_channels=1,out_channels=32), paper UNet_fixed"
+}
